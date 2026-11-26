@@ -30,7 +30,7 @@
   {
     "objectID": "workshops/td7.html",
     "href": "workshops/td7.html",
-    "title": "TD 7 : Modélisation",
+    "title": "TD 7 : Modélisation conceptuelle des données",
     "section": "",
     "text": "L3 MIASHS\n\n\nUniversité Paris Cité\n\n\nAnnée 2025\n\n\nCourse Homepage\n\n\nMoodle"
   },
@@ -179,7 +179,7 @@
     "href": "td-listings.html",
     "title": "Feuilles d’exercices",
     "section": "",
-    "text": "Note\n\n\n\nLes feuilles d’exercice forment le matériau de base des TDs et TPs. Vous êtes invités à les lire avant la séance et à réfléchir par vous-même. Les corrections seront disponibles dans les jours qui suivront chaque séance.\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Titre\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nDate\n\n\n\nTitre\n\n\n\nDescription\n\n\n\n\n\n\n\n\nSep 18, 2026\n\n\nTD 1 : Algèbre relationnelle, SQL\n\n\nAlgèbre relationnelle et requêtes SQL simples\n\n\n\n\n\n\nSep 25, 2026\n\n\nTD 2 : SQL\n\n\nRequêtes imbriquées, CTEs\n\n\n\n\n\n\nOct 2, 2026\n\n\nTD 3 : SQL\n\n\nFonctions d’agrégation, requêtes imbriquées\n\n\n\n\n\n\nOct 9, 2026\n\n\nTD de révision : SQL\n\n\nJointures, requêtes imbriquées, CTEs, fonctions d’agrégation\n\n\n\n\n\n\nOct 16, 2026\n\n\nTD SQL bonus : notions avancées\n\n\nFonctions SQL, fonctions fenêtres\n\n\n\n\n\n\nOct 23, 2026\n\n\nTD 4 : Définition de données, Contraintes\n\n\nDéfinition de données, Contraintes\n\n\n\n\n\n\nNov 6, 2026\n\n\nTD supplémentaire SQL\n\n\nRévision SQL (LMD et LDD)\n\n\n\n\n\n\nNov 13, 2026\n\n\nTD 5 : Dépendances fonctionnelles et clés\n\n\nDF, fermetures transitives, clés, couvertures irrédondantes\n\n\n\n\n\n\nNov 20, 2026\n\n\nTD 6 : décompositions et formes normales\n\n\npertes de DF, pertes d’information, FN2, FN3, FN4, Algorithme de décomposition FN3 SPD SPI, Algorithme de décomposition FNBC SPI\n\n\n\n\n\n\nNov 27, 2026\n\n\nTD 7 : Modélisation\n\n\nModélisation conceptuelle des données\n\n\n\n\n\n\nDec 4, 2026\n\n\nTD 8 : Modélisation Conceptuelle des Données\n\n\nÉtudes de cas\n\n\n\n\n\n\nNo matching items",
+    "text": "Note\n\n\n\nLes feuilles d’exercice forment le matériau de base des TDs et TPs. Vous êtes invités à les lire avant la séance et à réfléchir par vous-même. Les corrections seront disponibles dans les jours qui suivront chaque séance.\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Titre\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nDate\n\n\n\nTitre\n\n\n\nDescription\n\n\n\n\n\n\n\n\nSep 18, 2026\n\n\nTD 1 : Algèbre relationnelle, SQL\n\n\nAlgèbre relationnelle et requêtes SQL simples\n\n\n\n\n\n\nSep 25, 2026\n\n\nTD 2 : SQL\n\n\nRequêtes imbriquées, CTEs\n\n\n\n\n\n\nOct 2, 2026\n\n\nTD 3 : SQL\n\n\nFonctions d’agrégation, requêtes imbriquées\n\n\n\n\n\n\nOct 9, 2026\n\n\nTD de révision : SQL\n\n\nJointures, requêtes imbriquées, CTEs, fonctions d’agrégation\n\n\n\n\n\n\nOct 16, 2026\n\n\nTD SQL bonus : notions avancées\n\n\nFonctions SQL, fonctions fenêtres\n\n\n\n\n\n\nOct 23, 2026\n\n\nTD 4 : Définition de données, Contraintes\n\n\nDéfinition de données, Contraintes\n\n\n\n\n\n\nNov 6, 2026\n\n\nTD supplémentaire SQL\n\n\nRévision SQL (LMD et LDD)\n\n\n\n\n\n\nNov 13, 2026\n\n\nTD 5 : Dépendances fonctionnelles et clés\n\n\nDF, fermetures transitives, clés, couvertures irrédondantes\n\n\n\n\n\n\nNov 20, 2026\n\n\nTD 6 : décompositions et formes normales\n\n\npertes de DF, pertes d’information, FN2, FN3, FN4, Algorithme de décomposition FN3 SPD SPI, Algorithme de décomposition FNBC SPI\n\n\n\n\n\n\nNov 27, 2026\n\n\nTD 7 : Modélisation conceptuelle des données\n\n\nEtudes de cas simples\n\n\n\n\n\n\nDec 4, 2026\n\n\nTD 8 : Modélisation Conceptuelle des Données\n\n\nÉtudes de cas\n\n\n\n\n\n\nNo matching items",
     "crumbs": [
       "Exercices"
     ]
@@ -5139,21 +5139,21 @@
   {
     "objectID": "workshops/td7.html#exercice-1",
     "href": "workshops/td7.html#exercice-1",
-    "title": "TD 7 : Modélisation",
+    "title": "TD 7 : Modélisation conceptuelle des données",
     "section": "Exercice 1",
     "text": "Exercice 1\nOn étudie une partie du SI d’un supermarché concernant la mise en rayon des produits et on a collecté les informations suivantes :\n\nChaque produit a un nom et un prix et appartient à une catégorie.\nLe supermarché a plusieurs rayons, un rayon étant caractérisé par un étage et un numéro de rangée.\nLes produits d’une même catégorie sont placés dans le même rayon.\nUn rayon peut contenir des produits de plusieurs catégories.\n\n\n\n\n\n\n\nNoteQuestion\n\n\n\nIdentifier les entités et les associations, puis écrire un diagramme E/A et préciser les cardinalités en les justifiant."
   },
   {
     "objectID": "workshops/td7.html#exercice-2",
     "href": "workshops/td7.html#exercice-2",
-    "title": "TD 7 : Modélisation",
+    "title": "TD 7 : Modélisation conceptuelle des données",
     "section": "Exercice 2",
     "text": "Exercice 2\nOn étudie le SI des commandes d’un magasin et on a collecté les informations suivantes :\n\nLes clients du magasin sont identifiés par un numéro et ont un nom.\nLes produits vendus par le magasin sont identifiés par un numéro, ont un nom et un prix.\nChaque commande est identifiée par un numéro, a une date et est passée par un client.\nUne commande peut contenir plusieurs lignes de commande. Sur chaque ligne de commande sont enregistrés un numéro de produit et la quantité commandée pour celui-ci.\n\n\n\n\n\n\n\nNoteQuestion\n\n\n\nIdentifier les entités et les associations, puis écrire un diagramme E/A et préciser les cardinalités en les justifiant."
   },
   {
     "objectID": "workshops/td7.html#exercice-3",
     "href": "workshops/td7.html#exercice-3",
-    "title": "TD 7 : Modélisation",
+    "title": "TD 7 : Modélisation conceptuelle des données",
     "section": "Exercice 3",
     "text": "Exercice 3\nOn étudie une partie du SI d’un réseau social et on a collecté les informations suivantes :\n\nChaque utilisateur est identifié par un identifiant unique et a un nom, un email et une date de naissance.\nLes utilisateurs peuvent s’abonner à d’autres utilisateurs. Un utilisateur peut suivre plusieurs utilisateurs et être suivi par plusieurs utilisateurs.\nLes utilisateurs peuvent créer des publications.\nChaque publication est identifiée par un identifiant unique, a un titre, un contenu et une date de publication. Une publication est faite par un seul utilisateur.\nLes utilisateurs peuvent commenter les publications.\nChaque commentaire est identifié par un identifiant unique, a un contenu et une date de publication. Un commentaire est fait par un seul utilisateur et concerne une seule publication.\n\n\n\n\n\n\n\nNoteQuestion\n\n\n\nIdentifier les entités et les associations, puis écrire un diagramme E/A et préciser les cardinalités en les justifiant."
   },
@@ -5167,7 +5167,7 @@
   {
     "objectID": "workshops/td7.html#exercice-4",
     "href": "workshops/td7.html#exercice-4",
-    "title": "TD 7 : Modélisation",
+    "title": "TD 7 : Modélisation conceptuelle des données",
     "section": "Exercice 4",
     "text": "Exercice 4\nÉcrire un diagramme E/A avec les cardinalités pour les consultations d’une clinique vétérinaire dont voici les caractéristiques.\n\nLa clinique emploie des vétérinaires pour lesquels on enregistre un numéro d’employé unique, un nom, un prénom, une spécialité et un numéro de téléphone.\nLa clinique reçoit des animaux pour lesquels on enregistre un numéro d’identification unique, un nom, une date de naissance, une espèce (ex: chien, chat), et un poids.\nChaque animal appartient à un seul propriétaire.\nPour chaque propriétaire, on enregistre un numéro de client unique, un nom, un prénom, une adresse et un numéro de téléphone.\nUn propriétaire peut posséder plusieurs animaux.\nPour chaque consultation, on enregistre un numéro de consultation unique, une date et une heure, ainsi que des observations faites par le vétérinaire.\nUne consultation est effectuée par un seul vétérinaire et concerne un seul animal.\nUn animal peut subir plusieurs consultations.\nPour chaque type d’acte médical pratiqué dans la clinique (ex: vaccination, prise de sang, etc.), on enregistre un code unique, une description et un tarif.\nSi un ou des actes médicaux sont réalisés au cours d’une consultation, on enregistre le type d’acte et la quantité effectuée.\nIl peut y avoir plusieurs types d’actes réalisés au cours d’une même consultation."
   },
