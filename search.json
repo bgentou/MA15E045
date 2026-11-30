@@ -1641,7 +1641,7 @@
     "href": "slides/Modelisation_2.html#traduction-des-associations-faibles-et-des-spécialisations",
     "title": "Modélisation II :",
     "section": "Traduction des associations faibles et des spécialisations",
-    "text": "Traduction des associations faibles et des spécialisations\n\nLes spécialisations et les associations faibles du modèle E/A sont des associations binaires un à plusieurs qui sont traduites selon le principe précédent.\nPour les spécialisations, comme l’entité spécialisée n’avait pas d’identifiant, l’attribut introduit par traduction de l’association de spécialisation devient la clé primaire.\nPour les entités faibles, l’assocation faible avec l’entité forte de référence est déjà traduite par décomposition de l’identifiant concaténé en deux attributs qui forment la clé primaire de la table traduisant l’entité faible."
+    "text": "Traduction des associations faibles et des spécialisations\n\nLes spécialisations et les associations faibles du modèle E/A sont des associations binaires un à un ou un à plusieurs et sont traduites selon le principe précédent.\nPour les spécialisations, comme l’entité spécialisée n’avait pas d’identifiant, l’attribut introduit par traduction de l’association de spécialisation devient la clé primaire.\nPour les entités faibles, l’assocation faible avec l’entité forte de référence est déjà traduite par décomposition de l’identifiant concaténé en deux attributs qui forment la clé primaire de la table traduisant l’entité faible."
   },
   {
     "objectID": "slides/Modelisation_2.html#exemple-de-traduction-dune-association-faible",
@@ -1690,7 +1690,7 @@
     "href": "slides/Modelisation_2.html#traduction-dune-association-n-aire",
     "title": "Modélisation II :",
     "section": "Traduction d’une association \\(n\\)-aire",
-    "text": "Traduction d’une association \\(n\\)-aire\nSoient \\(n&gt;2\\), \\(E_1\\), \\(\\dots\\), \\(E_n\\) des entités et \\(A\\) une association \\(n\\)-aire entre ces entités.\n\nDécomposition de l’association \\(A\\) en une entité faible et \\(n\\) associations binaires de type 1 à plusieurs ou 1 à 1.\nTraduction en tables de cette décomposition."
+    "text": "Traduction d’une association \\(n\\)-aire\nSoient \\(n&gt;2\\), \\(E_1\\), \\(\\dots\\), \\(E_n\\) des entités et \\(A\\) une association \\(n\\)-aire entre ces entités.\n\nDécomposition de l’association \\(A\\) en une entité faible et \\(n\\) associations binaires de type 1 à plusieurs.\nTraduction en tables de cette décomposition.\n\n\n\n\n\n\n\nNote\n\n\nUne association \\(n\\)-aire (\\(n \\ge 3\\)) a nécessairement des cardinalités \\(0:n\\) ou \\(1:n\\) du côté de toutes les entités participantes sinon elle n’a pas lieu d’être créée dans le MCD. Il faut créer à la place \\(n-1\\) associations binaires."
   },
   {
     "objectID": "slides/Modelisation_2.html#exemple-de-lassociation-flight",
@@ -3342,7 +3342,7 @@
     "href": "slides/Modelisation_1.html#restructuration-des-spécialisations",
     "title": "Modélisation I : Entité/Association",
     "section": "Restructuration des spécialisations",
-    "text": "Restructuration des spécialisations\nPour simplifier le MCD (et le futur MLD, donc la base de données)\n\nÉliminer les entités mères (spécialisation totale avec peu d’attributs propres à l’entié mère)\n\nOU\n\nÉliminer les entités filles (entités filles ont peu d’attributs propres, participent à peu d’associations)\n\nOU\n\nSimuler la spécialisation avec une association faible (les entités filles sont vues comme des entités faibles)"
+    "text": "Restructuration des spécialisations\nPour simplifier le MCD (et le futur MLD, donc la base de données)\n\nÉliminer les entités mères (spécialisation totale avec peu d’attributs propres à l’entité mère)\n\nOU\n\nÉliminer les entités filles (entités filles ont peu d’attributs propres, participent à peu d’associations)\n\nOU\n\nSimuler la spécialisation avec une association faible (les entités filles sont vues comme des entités faibles)"
   },
   {
     "objectID": "slides/Modelisation_1.html#compléter-le-schéma",

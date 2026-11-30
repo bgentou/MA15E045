@@ -493,7 +493,7 @@ Un ou plus (pas de borne supérieure)
 <section id="traduction-des-associations-faibles-et-des-spécialisations" class="slide level2 center">
 <h2>Traduction des associations faibles et des spécialisations</h2>
 <ul>
-<li><p>Les spécialisations et les associations faibles du modèle E/A sont des associations binaires <em>un à plusieurs</em> qui sont traduites selon le principe précédent.</p></li>
+<li><p>Les spécialisations et les associations faibles du modèle E/A sont des associations binaires <em>un à un</em> ou <em>un à plusieurs</em> et sont traduites selon le principe précédent.</p></li>
 <li><p>Pour les spécialisations, comme l’entité spécialisée n’avait pas d’identifiant, l’attribut introduit par traduction de l’association de spécialisation devient la clé primaire.</p></li>
 <li><p>Pour les entités faibles, l’assocation faible avec l’entité forte de référence est déjà traduite par décomposition de l’identifiant concaténé en deux attributs qui forment la clé primaire de la table traduisant l’entité faible.</p></li>
 </ul>
@@ -619,9 +619,22 @@ Un ou plus (pas de borne supérieure)
 <h2>Traduction d’une association <span class="math inline">\(n\)</span>-aire</h2>
 <p>Soient <span class="math inline">\(n&gt;2\)</span>, <span class="math inline">\(E_1\)</span>, <span class="math inline">\(\dots\)</span>, <span class="math inline">\(E_n\)</span> des entités et <span class="math inline">\(A\)</span> une association <span class="math inline">\(n\)</span>-aire entre ces entités.</p>
 <ul>
-<li>Décomposition de l’association <span class="math inline">\(A\)</span> en une entité faible et <span class="math inline">\(n\)</span> associations binaires de type <em>1 à plusieurs</em> ou <em>1 à 1</em>.</li>
+<li>Décomposition de l’association <span class="math inline">\(A\)</span> en une entité faible et <span class="math inline">\(n\)</span> associations binaires de type <em>1 à plusieurs</em>.</li>
 <li>Traduction en tables de cette décomposition.</li>
 </ul>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Note</strong></p>
+</div>
+<div class="callout-content">
+<p>Une association <span class="math inline">\(n\)</span>-aire (<span class="math inline">\(n \ge 3\)</span>) a nécessairement des cardinalités <span class="math inline">\(0:n\)</span> ou <span class="math inline">\(1:n\)</span> du côté de toutes les entités participantes sinon elle n’a pas lieu d’être créée dans le MCD. Il faut créer à la place <span class="math inline">\(n-1\)</span> associations binaires.</p>
+</div>
+</div>
+</div>
 </section>
 <section id="exemple-de-lassociation-flight" class="slide level2 center">
 <h2>Exemple de l’association <code>flight</code></h2>
